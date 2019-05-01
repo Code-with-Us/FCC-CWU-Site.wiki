@@ -1,0 +1,3 @@
+Welcome to the FCC-CWU-Site wiki!
+
+This is a collaboration project with Code-with-Us group, to assist, encourage, and create something awesome together. We will develop a website for the Code-With-Us group built around repurposed Free Code Camp (FCC) projects. This will aid our members in developing the skills they need to complete the FCC curriculum and integrate new technologies in an existing code base as they progress through it.
