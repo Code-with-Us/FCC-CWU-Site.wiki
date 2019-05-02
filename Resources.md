@@ -1,6 +1,6 @@
 # Table of Content
-- [Markdown](#markdown)
-- [Design](#design)
+1. [Markdown](#markdown)
+2. [Design](#design)
 
 ## Markdown
 
