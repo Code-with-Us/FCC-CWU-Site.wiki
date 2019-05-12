@@ -8,9 +8,9 @@ This project will serve as a homepage for the Code-with-US group.
 
 We had a really good meeting, and I am so so sorry that we did not record it. 
 
-@Rodrick has went above and beyond with setting up our new project, and @Kaisma and I got an opportunity to do a walk through with him. 
+Rodrick has went above and beyond with setting up our new project, and Kaisma and I got an opportunity to do a walk through with him. 
 
-He will be going over it again this thursday, and this time it will be *RECORDED* :slightly_smiling_face:. 
+He will be going over it again this Thursday, and this time it will be *RECORDED* 🙁  
 
 For now I want to make sure that you guys have the links so that you can look over things, and at least see the layout of the project.
 
@@ -20,7 +20,7 @@ https://www.figma.com/
 
 So if you can play around with it this week, and just get familiar with it, that will be great. 
 
-Once again, @Rodrick Rodrick will be going over it again. 
+Once again, Rodrick will be going over it again. 
 
 Here is the project Repo 
 https://github.com/Code-with-Us/FCC-CWU-Site
