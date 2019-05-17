@@ -78,6 +78,13 @@ We also went over how to review pull request, so basically we decided that once 
 
 in the video you will be able to find a in depth walk-through of doing pull request, and assigning reviewers. 
 
+Here is the Netlify link to our repo - https://laughing-benz-fbdc26.netlify.com.
+
+Rodrick will be sending out a link for MS Teams.
+
+Please take some time and play around with , we are looking at using Teams as a project management central location for all of project management stuff. 
+
+Have a great weekend everyone, and Happy Coding !!!
 
 
 
