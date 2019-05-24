@@ -16,5 +16,7 @@
 14. Tribute page idea 
 15. logo - branding 
 16. color theme - style - special effects 
+17.https://www.youtube.com/channel/UCbwXnUipZsLfUckBPsC7Jog- CSD tutorial from Rodrick 
+
 
 
