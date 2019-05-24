@@ -9,4 +9,12 @@
 7. naming convention 
 8. use prettier so that all code basically is the same 
 9. netlify for hosting 
+10. survey form = contact form 
+11. technical document - possible transfer wiki information 
+12. Linking our tribute cards in the portfolio page 
+13. landing page idea : https://www.youtube.com/watch?v=NNpwqrvPyyU&list=WL&index=1
+14. Tribute page idea 
+15. logo - branding 
+16. color theme - style - special effects 
+
 
