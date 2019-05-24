@@ -4,4 +4,9 @@
 2. Color Theme 
 3. Meeting notes rotation
 4. layout ideas
+5. branching - feature branch 
+6. commenting - Rodrick will try and find the Udacity notes 
+7. naming convention 
+8. use prettier so that all code basically is the same 
+9. netlify for hosting 
 
