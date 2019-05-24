@@ -17,6 +17,7 @@
 15. logo - branding 
 16. color theme - style - special effects 
 17.https://www.youtube.com/channel/UCbwXnUipZsLfUckBPsC7Jog- CSD tutorial from Rodrick 
+18. video links : https://drive.google.com/drive/folders/1Eb3CVowoCRk7blE11hz6EFc9FuDemIYn?usp=sharing
 
 
 
