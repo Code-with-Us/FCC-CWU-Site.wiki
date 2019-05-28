@@ -48,6 +48,7 @@ Have a great Mother's Day, and a great week.
 Please feel free to ask any questions, you do not need to wait til Thursday. 
 
 Happy Coding!!!
+<hr>
 
 ## May 16, 2019
 
@@ -85,9 +86,69 @@ Rodrick will be sending out a link for MS Teams.
 Please take some time and play around with , we are looking at using Teams as a project management central location for all of project management stuff. 
 
 Have a great weekend everyone, and Happy Coding !!!
+<hr>
+
+## May 23rd, 2019
+CWU Thursday Night Crew Meetup was led by Rodrick and facilitated by Ramona.
+<br>
+
+**FCC Projects**
+* The crew will begin building the firset FCC Reponsive Web Design Project, _Tribute Page_. Rodrick has created the user stories for the project. The project page and user stories  can be [found on the FCCU-CWU-Site GitHub page](https://github.com/Code-with-Us/FCC-CWU-Site/projects/1). Ideas were to each create individual tribute pages or one collaborative tribute page. **Final decision will be discussed/made** soon.
+<br>
+
+* Ideas for the other responsive web design projects were also discussed and will need to be revised as work on each project commences.
+  * **Project #2** - the plan is to create a contact form vs the survey form as demonstrated in the project requirements example.
+  <br>
+
+  * Ideas for how to collaborate on the other projects are still being deveoloped. Check the [brainstorming notes](https://github.com/Code-with-Us/FCC-CWU-Site/wiki/Brainstorming---Notes----Ideas) for information or to add your thoughts and suggestions.
+<br>
+
+**CWU Logo**
+* To be developed. Currently brainstorming if each person should be develop a logo for a final selection will be voted on.
+<br>
 
 
 
+**Importaklnt Links**
+* CWU webinar/meetup **Thursday Night Crew** recordings are currently hosted on [Google Drive](https://drive.google.com/drive/folders/1Eb3CVowoCRk7blE11hz6EFc9FuDemIYn).
+<br>
+
+* Brainstormng Notes Ideas Page hosts thoughts on project-related components such as hosting and feature branching, that are to be discussed.
+[Here's the link to the Brainstorming Page](https://github.com/Code-with-Us/FCC-CWU-Site/wiki/Brainstorming---Notes----Ideas).
+<br>
+
+* Netlify hosting will be used to host the project. The link to the page can be [found here - https://laughing-benz-fbdc26.netlify.com/](https://laughing-benz-fbdc26.netlify.com/).
+<br>
+
+
+* Code With US FCC Repo for project details.
+https://github.com/Code-with-Us/FCC-CWU-Site
+<br>
+
+* CWU Wiki Page. You can find previous meeting notes here - 
+https://github.com/Code-with-Us/FCC-CWU-Site/wiki
+<br>
+
+**Tools Being Used**
+* Microsoft Teams > DM Rodrick your email adress to be added to the team
+* Parcel
+* Figma
+* GitHub
+<br>
+
+**Invitation**
+* Currently considering inviting a few of the W3Develops team to join meeting once ideas are more concrete.
+<hr>
+
+#### :clipboard:PLAN DURING NEXT MEETING (Thursday, May 30, 2019):clipboard:
+* Begin designing the tribute page
+* Each one should come prepared with ideas on:
+  * colors for tribute page 
+  * Other project specifics
+  * CWU logo ideas / examples
+
+****
+:boom::raised_hands:**CONGRATULATIONS to RODRICK**:raised_hands::boom:  on landing a role as a Software Developer in Atlanta, GA. Please share your experinece and success as you progress!
 
 
 
