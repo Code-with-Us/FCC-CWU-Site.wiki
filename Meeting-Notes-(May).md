@@ -88,7 +88,7 @@ Please take some time and play around with , we are looking at using Teams as a 
 Have a great weekend everyone, and Happy Coding !!!
 <hr>
 
-## May 23rd, 2019
+## May 23, 2019
 CWU Thursday Night Crew Meetup was led by Rodrick and facilitated by Ramona.
 <br>
 
