@@ -93,7 +93,7 @@ CWU Thursday Night Crew Meetup was led by Rodrick and facilitated by Ramona.
 <br>
 
 **FCC Projects**
-* The crew will begin building the firset FCC Reponsive Web Design Project, _Tribute Page_. Rodrick has created the user stories for the project. The project page and user stories  can be [found on the FCCU-CWU-Site GitHub page](https://github.com/Code-with-Us/FCC-CWU-Site/projects/1). Ideas were to each create individual tribute pages or one collaborative tribute page. **Final decision will be discussed/made** soon.
+* The crew will begin building the first FCC Reponsive Web Design Project, _Tribute Page_. Rodrick has created the user stories for the project. The project page and user stories  can be [found on the FCCU-CWU-Site GitHub page](https://github.com/Code-with-Us/FCC-CWU-Site/projects/1). Ideas were to each create individual tribute pages or one collaborative tribute page. **Final decision will be discussed/made** soon.
 <br>
 
 * Ideas for the other responsive web design projects were also discussed and will need to be revised as work on each project commences.
