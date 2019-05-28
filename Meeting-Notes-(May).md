@@ -109,7 +109,7 @@ CWU Thursday Night Crew Meetup was led by Rodrick and facilitated by Ramona.
 
 
 
-**Importaklnt Links**
+**Important Links**
 * CWU webinar/meetup **Thursday Night Crew** recordings are currently hosted on [Google Drive](https://drive.google.com/drive/folders/1Eb3CVowoCRk7blE11hz6EFc9FuDemIYn).
 <br>
 
