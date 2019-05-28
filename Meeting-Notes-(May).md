@@ -104,7 +104,7 @@ CWU Thursday Night Crew Meetup was led by Rodrick and facilitated by Ramona.
 <br>
 
 **CWU Logo**
-* To be developed. Currently brainstorming if each person should be develop a logo for a final selection will be voted on.
+* To be developed. Currently brainstorming if each person should develop a logo for a final selection to be voted on.
 <br>
 
 
